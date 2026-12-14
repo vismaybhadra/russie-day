@@ -1,29 +1,49 @@
 {
-  "title": "Russie Day",
-  "kicker": "You're invited to celebrate",
-  "from": "Bubby",
-  "message": "Another year of you, and somehow you keep getting better. I've planned a whole day around my favourite person, so clear your calendar, wear something cute, and leave the rest to me.",
-  "start": "2026-12-20T03:00:00.000Z",
+  "title": "Russie Day 2026",
+  "kicker": "You're invited to",
+  "from": "Bookes",
+  "message": "Hey Beautiful, I can't believe it's been another year of growing up. I'm so glad to be able to celebrate your birthday with you, and I hope I'm able to make it another special day for you. I've planned something small to celebrate my favourite person, the one that means everything and anything to me. Please dress up with something cute and fancy; you know the usual colour scheme. I love you so much, and I'm so eternally grateful to have you in my life. \n\nI can't wait to celebrate every little thing with you for 30+ years. ",
+  "start": "2026-12-20T02:00:00.000Z",
   "end": "2026-12-20T12:59:00.000Z",
   "timezone": "Australia/Sydney",
-  "venue": "Somewhere special",
+  "venue": "To the Moon and Back",
   "address": "Sydney NSW",
-  "dressCode": "Black & white, a little bit fancy",
+  "dressCode": "Black & white, a little bit fancy, a little bit cute, a little bit of you. ",
   "schedule": [
     {
-      "time": "2:00 pm",
-      "title": "Arrivals & drinks",
+      "time": "1:00 pm",
+      "title": "Hugs & Kisses",
+      "note": "24 kisses for the Birthday Girl!"
+    },
+    {
+      "time": "3:00 pm",
+      "title": "Pop!!",
       "note": "Something bubbly to start"
     },
     {
-      "time": "7:00pm",
+      "time": "4:00 pm",
+      "title": "Head off to the city",
+      "note": ""
+    },
+    {
+      "time": "5:00 pm",
+      "title": "Exploration",
+      "note": "Just a small activity to enjoy"
+    },
+    {
+      "time": "6:00 pm",
+      "title": "People Watching",
+      "note": "Just something easy to get the vibes going"
+    },
+    {
+      "time": "7:00 pm",
       "title": "Drinks @ Dean & Nancy",
       "note": "Watching the Sunset go bye"
     },
     {
       "time": "8:45 pm",
       "title": "Dinner @ Vito's",
-      "note": "All your favourites"
+      "note": "Something Italian"
     },
     {
       "time": "9:30 pm",
@@ -33,7 +53,7 @@
     {
       "time": "10:00 pm",
       "title": "Post Dinner Drinks @ Palmers",
-      "note": "Until the birthday girl says stop"
+      "note": "Until its time to go!"
     }
   ],
   "photos": [],

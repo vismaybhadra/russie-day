@@ -4,25 +4,32 @@ PRODID:-//Russie Day//Invite//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:russie-day-20261220T030000Z@russieday
-DTSTAMP:20261214T100030Z
-DTSTART:20261220T030000Z
+UID:russie-day-20261220T020000Z@russieday
+DTSTAMP:20261214T101213Z
+DTSTART:20261220T020000Z
 DTEND:20261220T125900Z
-SUMMARY:Russie Day
-LOCATION:Somewhere special\, Sydney NSW
-DESCRIPTION:Another year of you\, and somehow you keep getting better. I've
-  planned a whole day around my favourite person\, so clear your calendar\,
-  wear something cute\, and leave the rest to me.\n\nThe plan:\n2:00 pm - A
- rrivals & drinks (Something bubbly to start)\n7:00pm - Drinks @ Dean & Nan
- cy (Watching the Sunset go bye)\n8:45 pm - Dinner @ Vito's (All your favou
- rites)\n9:30 pm - Special Celebrations (Make a wish)\n10:00 pm - Post Dinn
- er Drinks @ Palmers (Until the birthday girl says stop)\n\nDress code: Bla
- ck & white\, a little bit fancy\n\nhttps://vismaybhadra.github.io/russie-d
- ay/
+SUMMARY:Russie Day 2026
+LOCATION:To the Moon and Back\, Sydney NSW
+DESCRIPTION:Hey Beautiful\, I can't believe it's been another year of growi
+ ng up. I'm so glad to be able to celebrate your birthday with you\, and I 
+ hope I'm able to make it another special day for you. I've planned somethi
+ ng small to celebrate my favourite person\, the one that means everything 
+ and anything to me. Please dress up with something cute and fancy\; you kn
+ ow the usual colour scheme. I love you so much\, and I'm so eternally grat
+ eful to have you in my life. \n\nI can't wait to celebrate every little th
+ ing with you for 30+ years. \n\nThe plan:\n1:00 pm - Hugs & Kisses (24 kis
+ ses for the Birthday Girl!)\n3:00 pm - Pop!! (Something bubbly to start)\n
+ 4:00 pm - Head off to the city\n5:00 pm - Exploration (Just a small activi
+ ty to enjoy)\n6:00 pm - People Watching (Just something easy to get the vi
+ bes going)\n7:00 pm - Drinks @ Dean & Nancy (Watching the Sunset go bye)\n
+ 8:45 pm - Dinner @ Vito's (Something Italian)\n9:30 pm - Special Celebrati
+ ons (Make a wish)\n10:00 pm - Post Dinner Drinks @ Palmers (Until its time
+  to go!)\n\nDress code: Black & white\, a little bit fancy\, a little bit 
+ cute\, a little bit of you. \n\nhttps://vismaybhadra.github.io/russie-day/
 URL:https://vismaybhadra.github.io/russie-day/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Russie Day is tomorrow!
+DESCRIPTION:Russie Day 2026 is tomorrow!
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
