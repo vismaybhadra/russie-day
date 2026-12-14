@@ -4,19 +4,21 @@ PRODID:-//Russie Day//Invite//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:russie-day-20270116T070000Z@russieday
-DTSTAMP:20261214T080731Z
-DTSTART:20270116T070000Z
-DTEND:20270116T123000Z
+UID:russie-day-20261220T030000Z@russieday
+DTSTAMP:20261214T095929Z
+DTSTART:20261220T030000Z
+DTEND:20261220T125900Z
 SUMMARY:Russie Day
 LOCATION:Somewhere special\, Sydney NSW
 DESCRIPTION:Another year of you\, and somehow you keep getting better. I've
   planned a whole day around my favourite person\, so clear your calendar\,
-  wear something cute\, and leave the rest to me.\n\nThe plan:\n6:00 pm - A
- rrivals & drinks (Something bubbly to start)\n7:00 pm - Dinner (All your f
- avourites)\n8:30 pm - Cake & speeches (Make a wish)\n9:30 pm - Dancing (Un
- til the birthday girl says stop)\n\nDress code: Black & white\, a little b
- it fancy\n\nhttps://vismaybhadra.github.io/russie-day/
+  wear something cute\, and leave the rest to me.\n\nThe plan:\n2:00 pm - A
+ rrivals & drinks (Something bubbly to start)\n7:00pm - Drinks @ Dean & Nan
+ cy (Watching the Sunset go bye)\n8:45 pm - Dinner @ Vito's (All your favou
+ rites)\n9:30 pm - Special Celebrations (Make a wish)\n10:00 pm - Post Dinn
+ er Drinks @ Palmers (Until the birthday girl says stop)\n\nDress code: Bla
+ ck & white\, a little bit fancy\n\nhttps://vismaybhadra.github.io/russie-d
+ ay/
 URL:https://vismaybhadra.github.io/russie-day/
 BEGIN:VALARM
 ACTION:DISPLAY

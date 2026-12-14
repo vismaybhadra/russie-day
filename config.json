@@ -3,17 +3,38 @@
   "kicker": "You're invited to celebrate",
   "from": "Your favourite person",
   "message": "Another year of you, and somehow you keep getting better. I've planned a whole day around my favourite person, so clear your calendar, wear something cute, and leave the rest to me.",
-  "start": "2027-01-16T07:00:00.000Z",
-  "end": "2027-01-16T12:30:00.000Z",
+  "start": "2026-12-20T03:00:00.000Z",
+  "end": "2026-12-20T12:59:00.000Z",
   "timezone": "Australia/Sydney",
   "venue": "Somewhere special",
   "address": "Sydney NSW",
   "dressCode": "Black & white, a little bit fancy",
   "schedule": [
-    { "time": "6:00 pm", "title": "Arrivals & drinks", "note": "Something bubbly to start" },
-    { "time": "7:00 pm", "title": "Dinner", "note": "All your favourites" },
-    { "time": "8:30 pm", "title": "Cake & speeches", "note": "Make a wish" },
-    { "time": "9:30 pm", "title": "Dancing", "note": "Until the birthday girl says stop" }
+    {
+      "time": "2:00 pm",
+      "title": "Arrivals & drinks",
+      "note": "Something bubbly to start"
+    },
+    {
+      "time": "7:00pm",
+      "title": "Drinks @ Dean & Nancy",
+      "note": "Watching the Sunset go bye"
+    },
+    {
+      "time": "8:45 pm",
+      "title": "Dinner @ Vito's",
+      "note": "All your favourites"
+    },
+    {
+      "time": "9:30 pm",
+      "title": "Special Celebrations",
+      "note": "Make a wish"
+    },
+    {
+      "time": "10:00 pm",
+      "title": "Post Dinner Drinks @ Palmers",
+      "note": "Until the birthday girl says stop"
+    }
   ],
   "photos": [],
   "pinHash": "131f5c29ca82b9a51123f36c2840a243bd4ae7510eb3cf7ba0bcb34c920a70b1"
